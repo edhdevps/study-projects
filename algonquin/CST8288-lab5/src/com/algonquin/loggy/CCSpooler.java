@@ -1,0 +1,30 @@
+package com.algonquin.loggy;
+
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+/**
+ * Spooler that manages the thread pool for closed-captioning workers.
+ * (Unchanged from previous lab.)
+ */
+public class CCSpooler {
+
+    private final ExecutorService executor;
+
+    public CCSpooler() {
+        // Creating a pool of 5 threads.
+        this.executor = Executors.newFixedThreadPool(5);
+    }
+
+    public void enqueue(Recording recording) {
+        Runnable worker = new CCWorker(recording);
+        executor.execute(worker);
+    }
+
+    public void shutdown() {
+        executor.shutdown();
+        while (!executor.isTerminated()) {
+        }
+        System.out.println("Finished all threads");
+    }
+}
