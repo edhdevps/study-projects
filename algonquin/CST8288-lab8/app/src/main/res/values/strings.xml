@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">lab8</string>
+
+    <!-- Accessibility strings for the Navigation Drawer toggle -->
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="dad_joke">Why don\'t scientists trust atoms? Because they make up everything!</string>
+    <string name="nav_close">Close navigation drawer</string>
+</resources>

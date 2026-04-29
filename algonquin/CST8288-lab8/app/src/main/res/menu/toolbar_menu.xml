@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Icon item 1 - visible in toolbar -->
+    <item
+        android:id="@+id/action_item1"
+        android:title="Choice 1"
+        android:icon="@drawable/icon1"
+        app:showAsAction="always" />
+
+    <!-- Icon item 2 - visible in toolbar -->
+    <item
+        android:id="@+id/action_item2"
+        android:title="Choice 2"
+        android:icon="@drawable/icon2"
+        app:showAsAction="always" />
+
+    <!-- Overflow item - visible only in the three-dot menu -->
+    <item
+        android:id="@+id/action_item3"
+        android:title="Choice 3"
+        app:showAsAction="never" />
+
+</menu>
