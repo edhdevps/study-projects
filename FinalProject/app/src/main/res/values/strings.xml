@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">NASA Image of the Day</string>
+    <string name="app_version">Version 1.0</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_search">Search</string>
+    <string name="nav_favourites">Favourites</string>
+    <string name="nav_about">About</string>
+
+    <!-- MainActivity -->
+    <string name="welcome_message">Welcome! Use the menu to navigate.</string>
+
+    <!-- NasaSearchActivity -->
+    <string name="nasa_search_title">NASA Search</string>
+    <string name="select_date">Select a Date</string>
+    <string name="button_search">Search</string>
+    <string name="button_save">Save to Favourites</string>
+    <string name="image_title_label">Title:</string>
+    <string name="image_date_label">Date:</string>
+    <string name="image_url_label">URL:</string>
+    <string name="image_hdurl_label">HD Image Link</string>
+    <string name="toast_saved">Image saved to favourites!</string>
+    <string name="toast_already_saved">Already saved!</string>
+    <string name="snackbar_save_success">Image added to favourites successfully.</string>
+    <string name="progress_loading">Loading…</string>
+    <string name="help_search_title">How to use Search</string>
+    <string name="help_search_message">Select a date using the date picker, then press Search to load the NASA image of that day. Press Save to add it to your favourites list.</string>
+
+    <!-- FavouritesActivity -->
+    <string name="favourites_title">Favourites</string>
+    <string name="no_favourites">No saved images yet.</string>
+    <string name="button_delete">Delete</string>
+    <string name="dialog_delete_title">Delete Image</string>
+    <string name="dialog_delete_message">Do you want to remove this image from favourites?</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+    <string name="snackbar_deleted">Image removed from favourites.</string>
+    <string name="help_favourites_title">How to use Favourites</string>
+    <string name="help_favourites_message">This screen shows all images you have saved. Tap an item to view its details. Press Delete to remove it from the list.</string>
+
+    <!-- AboutActivity -->
+    <string name="about_title">About</string>
+    <string name="about_description">NASA Image of the Day\nVersion 1.0\n\nDeveloped by Eduardo\nStudent #: 041217885\nAlgonquin College – CST2335\nWinter 2026</string>
+    <string name="help_about_title">About this screen</string>
+    <string name="help_about_message">This screen shows information about the application and its developer.</string>
+
+    <!-- Toolbar -->
+    <string name="menu_help">Help</string>
+</resources>
