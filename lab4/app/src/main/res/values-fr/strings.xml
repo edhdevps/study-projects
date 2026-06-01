@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Application de tâches</string>
+    <string name="hint_type_here">Écrivez ici</string>
+    <string name="label_urgent">Urgent</string>
+    <string name="button_add">Ajouter</string>
+    <string name="dialog_title">Voulez-vous supprimer ceci?</string>
+    <string name="dialog_message">La ligne sélectionnée est : </string>
+    <string name="dialog_yes">Oui</string>
+    <string name="dialog_no">Non</string>
+    <string name="toast_empty_input">Veuillez entrer une tâche</string>
+</resources>

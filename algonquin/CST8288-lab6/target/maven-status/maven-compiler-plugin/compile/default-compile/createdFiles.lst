@@ -1,0 +1,7 @@
+com\algonquin\loggy\dao\DBConnection.class
+com\algonquin\loggy\inmemory\ApplicationInMemory.class
+com\algonquin\loggy\dao\ApplicationDao.class
+com\algonquin\loggy\services\ApplicationService.class
+com\algonquin\loggy\servlets\LogsServlet.class
+com\algonquin\loggy\beans\Log.class
+com\algonquin\loggy\beans\TextLog.class

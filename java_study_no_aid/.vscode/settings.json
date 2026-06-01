@@ -1,0 +1,19 @@
+{
+  // Desativa as sugestões automáticas enquanto você digita
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  
+  // Impede que as sugestões apareçam ao digitar um ponto (.)
+  "editor.suggestOnTriggerCharacters": false,
+  
+  // Desativa sugestões baseadas em palavras já escritas no arquivo
+  "editor.wordBasedSuggestions": "off",
+  
+
+  // (Opcional) Desativa o auto-import do Java, forçando você a importar manualmente
+  "java.completion.importOrder": [],
+  "java.suggest.imports.allSystemClasses": false
+}
