@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">J\'aime Android</string>
+    <string name="tv_title">J\'aime Android</string>
+    <string name="switch_text">Allumer/Éteindre</string>
+    <string name="btn_press_me">Appuyez-moi</string>
+    <string name="cb_check">Regardez ça!</string>
+    <string name="et_hint">J\'aime Android</string>
+    <string name="toast_message">Le libellé a été mis à jour</string>
+    <string name="snack_text">La case est maintenant </string>
+    <string name="on_text">activée</string>
+    <string name="off_text">désactivée</string>
+    <string name="undo">Annuler</string>
+</resources>

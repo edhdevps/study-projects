@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="2"
+    android:rowCount="4"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_title_grid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_column="0"
+        android:layout_row="0"
+        android:layout_gravity="fill_horizontal"
+        android:text="@string/tv_title"
+        android:textSize="30dp" />
+
+    <ImageButton
+        android:id="@+id/img_flag_grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_column="1"
+        android:layout_row="0"
+        android:src="@drawable/flag" />
+
+    <Switch
+        android:id="@+id/sw_toggle_grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_column="0"
+        android:layout_row="1"
+        android:text="@string/switch_text" />
+
+    <Button
+        android:id="@+id/btn_press_me_grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_column="0"
+        android:layout_row="2"
+        android:text="@string/btn_press_me" />
+
+    <CheckBox
+        android:id="@+id/cb_check_grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_column="1"
+        android:layout_row="2"
+        android:text="@string/cb_check" />
+
+    <EditText
+        android:id="@+id/et_input_grid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_column="0"
+        android:layout_row="3"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal"
+        android:hint="@string/et_hint" />
+
+</GridLayout>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">I Love Android</string>
+    <string name="tv_title">I Love Android</string>
+    <string name="switch_text">Switch on/off</string>
+    <string name="btn_press_me">Press Me</string>
+    <string name="cb_check">Check this out!</string>
+    <string name="et_hint">I Love Android</string>
+    <string name="toast_message">Label has been updated</string>
+    <string name="snack_text">The check box is now </string>
+    <string name="on_text">on</string>
+    <string name="off_text">off</string>
+    <string name="undo">Undo</string>
+</resources>
